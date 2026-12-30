@@ -50,25 +50,25 @@ const anubis = {
 ## Teknolojiler
 
 <p>
-<picture><img src="assets/tech-1.png" alt="Diller: JavaScript, TypeScript, Rust, Python, Lua, HTML, CSS, PowerShell" width="398"></picture>
-<picture><img src="assets/tech-2.png" alt="Arayüz: React, Next.js, Tailwind CSS, Electron, Vite, Framer Motion, Radix UI, GSAP, Lenis, Remotion" width="398"></picture>
-<picture><img src="assets/tech-3.png" alt="Sunucu ve veritabanı: Node.js, discord.js, Supabase, PostgreSQL, MongoDB, SQLite, Cloudflare, Linux, Mongoose, PM2, Tailscale" width="398"></picture>
-<picture><img src="assets/tech-4.png" alt="Araçlar: Git, GitHub, VS Code, npm, Roblox Studio, ESLint, Prettier, FFmpeg" width="398"></picture>
+<picture><img src="assets/tech-1.png" alt="Diller: JavaScript, TypeScript, Rust, Python, Lua, HTML, CSS, PowerShell" width="419"></picture>
+<picture><img src="assets/tech-2.png" alt="Arayüz: React, Next.js, Tailwind CSS, Electron, Vite, Framer Motion, Radix UI, GSAP, Lenis, Remotion" width="419"></picture>
+<picture><img src="assets/tech-3.png" alt="Sunucu ve veritabanı: Node.js, discord.js, Supabase, PostgreSQL, MongoDB, SQLite, Cloudflare, Linux, Mongoose, PM2, Tailscale" width="419"></picture>
+<picture><img src="assets/tech-4.png" alt="Araçlar: Git, GitHub, VS Code, npm, Roblox Studio, ESLint, Prettier, FFmpeg" width="419"></picture>
 </p>
 
 ## İstatistikler
 
 <p>
 <picture><img src="assets/stats-1.png" alt="Aylara göre katkı grafiği" width="100%"></picture>
-<picture><img src="assets/stats-2.png" alt="Repolara göre diller" width="402"></picture>
-<picture><img src="assets/stats-3.png" alt="Commit saatleri" width="402"></picture>
-<picture><img src="assets/stats-4.png" alt="GitHub sayıları" width="402"></picture>
-<picture><img src="assets/stats-5.png" alt="Commitlere göre diller" width="402"></picture>
+<picture><img src="assets/stats-2.png" alt="Repolara göre diller" width="419"></picture>
+<picture><img src="assets/stats-3.png" alt="Commit saatleri" width="419"></picture>
+<picture><img src="assets/stats-4.png" alt="GitHub sayıları" width="419"></picture>
+<picture><img src="assets/stats-5.png" alt="Commitlere göre diller" width="419"></picture>
 </p>
 
 ## Projeler
 
 <p>
-<a href="https://github.com/anubissxd/anuvia"><img src="assets/project-1.png" alt="Anuvia, Windows için oyun başlatıcısı" width="402"></a>
-<a href="https://github.com/anubissxd/anupacks"><img src="assets/project-2.png" alt="AnuPacks, Minecraft mod paketleri" width="402"></a>
+<a href="https://github.com/anubissxd/anuvia"><img src="assets/project-1.png" alt="Anuvia, Windows için oyun başlatıcısı" width="419"></a>
+<a href="https://github.com/anubissxd/anupacks"><img src="assets/project-2.png" alt="AnuPacks, Minecraft mod paketleri" width="419"></a>
 </p>
